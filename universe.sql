@@ -89,10 +89,10 @@ CREATE TABLE public.galaxy (
     name character varying(100) NOT NULL,
     galaxy_type text NOT NULL,
     age_in_millions_of_years integer NOT NULL,
-    distance_from_earth_ly numeric NOT NULL,
+    distance_from_earth_ly integer NOT NULL,
     has_life boolean NOT NULL,
     is_visible boolean NOT NULL,
-    star_count_billions integer
+    star_count_billions numeric
 );
 
 
